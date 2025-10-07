@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+
+# Backups
+*.bak
+*~
+
+# Test output
+test_results/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
